@@ -2,6 +2,7 @@ import { useEffect, useState, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../Providers/AuthProviders';
 import { apiFetch, flattenParents, readTree } from '../../config/api';
+import Swal from 'sweetalert2';
 
 const readFileAsDataUrl = file => new Promise((resolve, reject) => {
 	const reader = new FileReader();
@@ -54,6 +55,14 @@ const RequestMember = () => {
 			setBanglaName('');
 			setImageFile(null);
 			setPhotoPreview('');
+			Swal.fire({
+				position: "center",
+				icon: "success",
+				title: "Request admin-এর কাছে পাঠানো হয়েছে।",
+				theme: 'dark',
+				showConfirmButton: false,
+				timer: 1500
+			}).then(() => navigate('/'))
 			setSuccess('আপনার request admin-এর কাছে পাঠানো হয়েছে। Approve হলে tree-তে দেখা যাবে।');
 		} catch (requestError) {
 			setError(requestError.message || 'Request পাঠানো যায়নি।');

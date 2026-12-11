@@ -39,7 +39,7 @@ const Navbar = () => {
 					{profile?.user_type === 'admin' && <Link onClick={() => setMenuOpen(false)} to="/comments" className="border border-teal-500 rounded-lg px-3 py-2.5 md:py-2">{!lan ? 'Comments' : 'মন্তব্য'}</Link>}
 					{profile?.user_type === 'admin' && <Link onClick={() => setMenuOpen(false)} to="/admin" className="border border-teal-500 rounded-lg px-3 py-2.5 md:py-2">Admin</Link>}
 					<button type="button" onClick={() => setLan(!lan)} className="border border-teal-500 rounded-lg px-3 py-2.5 md:py-2">{!lan ? 'বাংলা' : 'English'}</button>
-					<a href='https://youtu.be/ugQ7H-xEVSU' to="/family-photos" className="border border-teal-500 rounded-lg px-3 py-2.5 md:py-2">{!lan ? 'Tutorial' : 'টিউটোরিয়াল'}</a>
+					<a href='https://youtu.be/rl82P1Vf2DU' to="/family-photos" className="border border-teal-500 rounded-lg px-3 py-2.5 md:py-2">{!lan ? 'Tutorial' : 'টিউটোরিয়াল'}</a>
 					<div role="note" className="sm:hidden w-full rounded-xl border border-teal-500/60 bg-slate-950/80 px-4 py-3 text-center text-sm sm:text-base leading-relaxed">
 						{lan ? 'আপনার ছবি যুক্ত না থাকলে নিজের নামের পাশের ছবি আইকনে চাপ দিয়ে ছবি যুক্তির আবেদন করুন। অন্য কোনো সদস্যের ছবি আপনার কাছে থাকলে তাঁর নামের পাশের আইকন থেকেও ছবি পাঠাতে পারেন। Admin অনুমোদন করলে ছবিটি tree-তে যুক্ত বা পরিবর্তন হবে।' : 'If your photo is missing, use the image icon beside your name to request an upload. If you have a photo of another member, you can submit it from the icon beside their name too. The photo appears in the tree after admin approval.'}
 					</div>
